@@ -54,7 +54,7 @@ function ContentCard({ checkpoint, index, onInteract }) {
     <p className="intro-role">Software Development Engineer <span className="role-separator">/</span> SDE-I</p>
     <p className="intro-summary">I build software that connects <span>people, processes & devices.</span></p>
     <div className="intro-company"><span className="company-pulse" /> CURRENTLY AT <b>Shree Kamdhenu Electronics</b><i>(Akashganga)</i></div>
-    <div className="card-actions"><a className="primary-button" href={resumeUrl} download>DOWNLOAD RESUME <ArrowDown size={15} /></a><button className="text-button" onClick={() => onInteract(3)}>JUMP TO PROJECTS <ChevronRight size={14} /></button></div>
+    <div className="card-actions"><a className="primary-button" href={resumeUrl} download="Jigar-Prajapati-Android-Developer-Resume.pdf">DOWNLOAD RESUME <ArrowDown size={15} /></a><button className="text-button" onClick={() => onInteract(3)}>JUMP TO PROJECTS <ChevronRight size={14} /></button></div>
     <div className="card-footnote">PRESS <kbd>E</kbd> OR <kbd>ENTER</kbd> TO INTERACT <span>///</span> MOVE TO EXPLORE</div>
   </div>
   if (index === 1) return <div className="zone-card career-card">

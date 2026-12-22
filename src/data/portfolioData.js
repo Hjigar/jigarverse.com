@@ -538,5 +538,5 @@ export const summaryReport = {
   ],
 }
 
-export const resumeUrl = resolveAsset('Jigar Prajapati_Android Devloper.pdf')
+export const resumeUrl = resolveAsset('Jigar-Prajapati-Android-Developer-Resume.pdf')
 export const avatarUrl = resolveAsset('JIGAR.webp')
